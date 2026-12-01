@@ -1,0 +1,87 @@
+==============================================================
+  NetSupport RAT Infrastructure Hunter — 2026-12-02
+==============================================================
+
+📊 GESAMT AKTIVE HOSTS: 1261
+
+🔴 NEU HEUTE (15)
+     85.202.87.246      AS57271    BitWeb LLC                   RU  SSL:DESKTOP-TCRDU4C
+     46.8.19.148        AS204490   Contel OOO                   RU  SSL:WIN-J9D866ESIJ2
+     147.45.39.70       AS209207   Digital Hosting Provider LLC RU  SSL:DESKTOP-TCRDU4C
+     193.233.82.49      AS209207   Digital Hosting Provider LLC US  SSL:DESKTOP-TCRDU4C
+     88.151.117.68      AS50284    Goroshko Evgeniy Andreevich  RU  SSL:WIN-J9D866ESIJ2
+     5.34.179.127       AS8254     Green Floid LLC              US  SSL:WIN-J9D866ESIJ2
+     144.76.48.58       AS24940    Hetzner Online GmbH          DE  SSL:DESKTOP-2NFCDE2
+     85.137.252.86      AS215428   Mykyta Skorobohatko          ES  SSL:WIN-J9D866ESIJ2
+     185.154.15.202     AS204601   Podaon SIA                   NL  SSL:WIN-J9D866ESIJ2
+     179.254.133.115    AS207957   SERV.HOST GROUP LTD          BR  SSL:WIN-J9D866ESIJ2
+     185.170.153.239    AS207957   SERV.HOST GROUP LTD          DE  SSL:WIN-J9D866ESIJ2
+     80.76.42.53        AS212913   TIME-HOST-NET                RU  SSL:WIN-J9D866ESIJ2
+     185.99.97.96       AS212171   UOWH LLC                     NL  SSL:WIN-J9D866ESIJ2
+     138.249.133.254    AS217987   Xyber Wave Trade & Marketing - FZCO FI  SSL:WIN-J9D866ESIJ2
+     109.122.27.142     AS48031    ipbnb                        UA  SSL:WIN-J9D866ESIJ2
+
+💀 VERSCHWUNDEN (30)
+   193.238.154.3      AS8254     * As ISP we provide hosting, virtual, and dedicated servers. (seit 2026-07-15)
+   79.137.248.0       AS210644   AEZA GROUP LLC               (seit 2026-03-10)
+   48.102.181.169     AS215590   Ace Data Centers II, LLC     (seit 2026-11-19)
+   85.209.129.96      AS218731   Andris Jakovlevs             (seit 2026-03-10)
+   198.17.175.137     AS63023    CleanVDS.com LLC             (seit 2026-08-15)
+   193.233.86.244     AS210546   Cloud Hosting Solutions, Limited. (seit 2026-10-26)
+   147.45.39.63       AS209207   Digital Hosting Provider LLC (seit 2026-11-02)
+   80.76.32.135       AS200740   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-04-18)
+   92.118.9.7         AS200740   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-05-10)
+   195.123.210.122    AS50979    Green Floid LLC              (seit 2026-03-14)
+   144.31.0.90        AS215730   H2NEXUS CLOUD SERVICES FZCO  (seit 2026-03-16)
+   94.177.58.217      AS57043    Izitell Cloud - FZCO         (seit 2026-08-17)
+   185.186.140.235    AS204490   Kontel LLC                   (seit 2026-11-21)
+   103.139.48.59      AS200823   MHost LLC                    (seit 2026-11-21)
+   31.202.132.63      AS34700    Maxnet LLC, Kharkiv          (seit 2026-03-25)
+   178.251.204.9      AS63023    Octopuce                     (seit 2026-11-21)
+   85.209.88.254      AS204601   Podaon SIA                   (seit 2026-03-10)
+   185.241.52.189     AS204601   Podaon SIA                   (seit 2026-03-10)
+   45.132.106.83      AS204601   Podaon SIA                   (seit 2026-03-10)
+   185.231.70.182     AS204601   Podaon SIA                   (seit 2026-03-12)
+   185.154.15.183     AS204601   Podaon SIA                   (seit 2026-03-14)
+   45.81.226.180      AS204601   Podaon SIA                   (seit 2026-03-15)
+   45.137.66.40       AS204601   Podaon SIA                   (seit 2026-03-16)
+   31.76.54.128       AS207957   SERV.HOST GROUP LTD          (seit 2026-10-28)
+   31.76.6.151        AS207957   SERV.HOST GROUP LTD          (seit 2026-11-21)
+   193.42.110.150     AS60144    UA-Hosting SIA               (seit 2026-03-31)
+   109.122.196.119    AS213887   WAIcore Ltd                  (seit 2026-09-21)
+   31.77.196.172      AS215590   Xorek.Cloud Frankfurt        (seit 2026-10-25)
+   144.31.187.155     AS215590   Xorek.Cloud Frankfurt        (seit 2026-11-05)
+   2.27.22.43         AS215439   play2go.cloud - Cheap and reliable hosting (seit 2026-07-23)
+
+🔀 ASN-MIGRATIONEN (2)
+   186.246.53.225 | AS63023 Xyber Wave Trade & Marketing - FZCO → AS217987 Xyber Wave Trade & Marketing - FZCO
+   85.137.253.13 | AS6739 ONO_HFC → AS215428 Mykyta Skorobohatko
+
+🔑 ZERTIFIKAT-WECHSEL (13)
+   198.17.175.32 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   45.87.104.236 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   31.77.116.180 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   46.8.221.175 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   62.133.61.128 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   103.101.85.66 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   51.159.226.50 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   45.145.12.35 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   94.141.123.23 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   45.90.46.101 | Old CN: DESKTOP-TCRDU4C → New CN: WIN-J9D866ESIJ2
+   31.202.128.196 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.91.126.94 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   46.8.220.26 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+
+📡 TOP ASNs (aktive Hosts)
+   AS212171   UOWH LLC                     149 Hosts  ██████████████████████████████
+   AS208626   coopertino.ru                 56 Hosts  ██████████████████████████████
+   AS209207   Digital Hosting Provider LLC  52 Hosts  ██████████████████████████████
+   AS204601   Podaon SIA                    44 Hosts  ██████████████████████████████
+   AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP  44 Hosts  ██████████████████████████████
+   AS57271    BitWeb LLC                    37 Hosts  ██████████████████████████████
+   AS39798    MivoCloud SRL                 35 Hosts  ██████████████████████████████
+   AS204490   Contel OOO                    31 Hosts  ██████████████████████████████
+   AS207957   SERV.HOST GROUP LTD           31 Hosts  ██████████████████████████████
+   AS63023    CleanVDS.com LLC              27 Hosts  ███████████████████████████
+
+==============================================================

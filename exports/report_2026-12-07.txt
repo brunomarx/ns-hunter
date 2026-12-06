@@ -1,0 +1,67 @@
+==============================================================
+  NetSupport RAT Infrastructure Hunter — 2026-12-07
+==============================================================
+
+📊 GESAMT AKTIVE HOSTS: 1274
+
+🔴 NEU HEUTE (5)
+     48.102.49.224      AS207957   Ace Data Centers II, LLC     US  SSL:WIN-J9D866ESIJ2
+     141.133.172.228    AS62212    EE SmartApe OU               US  SSL:WIN-J9D866ESIJ2
+     195.211.98.146     AS204957   ROUTE 95 LLC                 US  SSL:WIN-J9D866ESIJ2
+     13.143.195.97      AS207957   SERV.HOST GROUP LTD          US  SSL:WIN-J9D866ESIJ2
+     185.64.76.148      AS208626   ServTech LTD                 RU  SSL:DESKTOP-TCRDU4C
+
+💀 VERSCHWUNDEN (27)
+   185.176.220.125    AS39845    2 Cloud Ltd.                 (seit 2026-04-15)
+   45.150.238.80      AS16262    ALEX BIG BOSS                (seit 2026-03-13)
+   103.27.157.152     AS218731   Andris Jakovlevs             (seit 2026-09-24)
+   168.113.215.2      AS209207   Digital Hosting Provider LLC (seit 2026-10-27)
+   193.233.75.209     AS209207   Digital Hosting Provider LLC (seit 2026-11-07)
+   193.162.143.162    AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-05-26)
+   185.39.207.87      AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-04-04)
+   45.129.96.216      AS208440   GmhostGrupp OU               (seit 2026-03-10)
+   94.156.232.29      AS215730   H2NEXUS LTD                  (seit 2026-05-28)
+   62.109.18.145      AS29182    JSC Datacenter               (seit 2026-11-25)
+   177.1.193.55       AS197283   Lagom Products LLC           (seit 2026-11-25)
+   185.86.79.241      AS201094   Mulgin Alexander Sergeevich  (seit 2026-11-20)
+   185.51.246.250     AS204601   Podaon SIA                   (seit 2026-03-10)
+   77.83.172.45       AS204601   Podaon SIA                   (seit 2026-03-10)
+   77.83.174.253      AS204601   Podaon SIA                   (seit 2026-03-13)
+   85.209.91.45       AS204601   Podaon SIA                   (seit 2026-03-13)
+   45.88.77.45        AS204601   Podaon SIA                   (seit 2026-03-24)
+   85.209.88.134      AS204601   Podaon SIA                   (seit 2026-11-07)
+   150.241.103.235    AS207957   SERV.HOST GROUP LTD          (seit 2026-09-17)
+   178.89.186.222     AS9198     Sergey Zasuhin               (seit 2026-03-14)
+   185.64.76.150      AS208626   ServTech LTD                 (seit 2026-11-07)
+   194.146.43.81      AS202958   TOO "Kompaniya Hoster.KZ"    (seit 2026-03-12)
+   77.91.86.126       AS213877   U1 DIGITAL SERVICES LTD      (seit 2026-11-06)
+   144.31.53.62       AS201988   VPSPay Networks LTD          (seit 2026-07-28)
+   185.102.115.143    AS218688   WULDI LLC                    (seit 2026-04-05)
+   194.190.70.52      AS208626   coopertino.ru                (seit 2026-11-07)
+   201.7.17.170       AS63023    ipbnb                        (seit 2026-10-31)
+
+🔑 ZERTIFIKAT-WECHSEL (10)
+   91.132.162.145 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   95.216.91.105 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   194.87.24.205 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   45.145.12.11 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   213.176.16.139 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   89.23.107.64 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   85.209.129.89 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   185.128.107.249 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.12.6.213 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.128.105.168 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+
+📡 TOP ASNs (aktive Hosts)
+   AS212171   UOWH LLC                     151 Hosts  ██████████████████████████████
+   AS208626   coopertino.ru                 54 Hosts  ██████████████████████████████
+   AS209207   Digital Hosting Provider LLC  49 Hosts  ██████████████████████████████
+   AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP  45 Hosts  ██████████████████████████████
+   AS57271    BitWeb LLC                    38 Hosts  ██████████████████████████████
+   AS204490   Contel OOO                    36 Hosts  ██████████████████████████████
+   AS39798    MivoCloud SRL                 34 Hosts  ██████████████████████████████
+   AS204601   Podaon SIA                    30 Hosts  ██████████████████████████████
+   AS205090   FIRST SERVER, SOCIEDAD LIMITADA  30 Hosts  ██████████████████████████████
+   AS63023    CleanVDS.com LLC              29 Hosts  █████████████████████████████
+
+==============================================================

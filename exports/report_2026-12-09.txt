@@ -1,0 +1,53 @@
+==============================================================
+  NetSupport RAT Infrastructure Hunter — 2026-12-09
+==============================================================
+
+📊 GESAMT AKTIVE HOSTS: 1286
+
+🔴 NEU HEUTE (9)
+     48.102.3.173       AS200203   Ace Data Centers II, LLC     US  SSL:WIN-J9D866ESIJ2
+     94.103.1.78        AS209207   Digital Hosting Provider LLC MD  SSL:DESKTOP-TCRDU4C
+     193.233.126.145    AS209207   Digital Hosting Provider LLC NL  SSL:DESKTOP-TCRDU4C
+     45.95.203.44       AS205090   FIRST SERVER, SOCIEDAD LIMITADA RU  SSL:WIN-J9D866ESIJ2
+     45.95.232.38       AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP CH  SSL:WIN-J9D866ESIJ2
+     185.246.154.60     AS50098    Happy Technologies LLC       RU  SSL:WIN-J9D866ESIJ2
+     188.130.233.19     AS204490   Izitell Cloud - FZCO         RU  SSL:WIN-J9D866ESIJ2
+     2.27.209.40        AS207957   SERV.HOST GROUP LTD          GB  SSL:WIN-J9D866ESIJ2
+     95.181.164.211     AS208626   coopertino.ru                RU  SSL:DESKTOP-TCRDU4C
+
+💀 VERSCHWUNDEN (2)
+   45.90.46.122       AS57271    BitWeb LLC                   (seit 2026-03-11)
+   109.172.93.70      AS51247    Serverio technologijos MB    (seit 2026-06-19)
+
+🔀 ASN-MIGRATIONEN (3)
+   109.122.27.134 | AS48031 ipbnb → AS217987 ipbnb
+   46.17.105.137 | AS204339 FIRST SERVER, SOCIEDAD LIMITADA → AS214602 FIRST SERVER, SOCIEDAD LIMITADA
+   80.76.32.92 | AS200740 FIRST SERVER, SOCIEDAD LIMITADA → AS218230 FIRST SERVER, SOCIEDAD LIMITADA
+
+🔑 ZERTIFIKAT-WECHSEL (12)
+   185.207.14.84 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   185.99.97.73 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   194.147.115.138 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   5.180.21.246 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   132.243.204.24 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   212.192.31.46 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.102.115.117 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   152.230.104.70 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   193.124.191.92 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   103.71.20.135 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.148.101.231 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   194.190.70.72 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+
+📡 TOP ASNs (aktive Hosts)
+   AS212171   UOWH LLC                     153 Hosts  ██████████████████████████████
+   AS208626   coopertino.ru                 57 Hosts  ██████████████████████████████
+   AS209207   Digital Hosting Provider LLC  51 Hosts  ██████████████████████████████
+   AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP  46 Hosts  ██████████████████████████████
+   AS57271    BitWeb LLC                    36 Hosts  ██████████████████████████████
+   AS39798    MivoCloud SRL                 35 Hosts  ██████████████████████████████
+   AS204490   Contel OOO                    35 Hosts  ██████████████████████████████
+   AS205090   FIRST SERVER, SOCIEDAD LIMITADA  33 Hosts  ██████████████████████████████
+   AS204601   Podaon SIA                    31 Hosts  ██████████████████████████████
+   AS63023    CleanVDS.com LLC              30 Hosts  ██████████████████████████████
+
+==============================================================

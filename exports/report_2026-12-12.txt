@@ -1,0 +1,112 @@
+==============================================================
+  NetSupport RAT Infrastructure Hunter — 2026-12-12
+==============================================================
+
+📊 GESAMT AKTIVE HOSTS: 1293
+
+🔴 NEU HEUTE (9)
+     138.124.126.70     AS209207   Digital Hosting Provider LLC RS  SSL:DESKTOP-TCRDU4C
+     191.217.215.54     AS215730   H2NEXUS CLOUD SERVICES FZCO  BR  SSL:WIN-J9D866ESIJ2
+     103.139.48.219     AS200823   MHost LLC                    NL  SSL:WIN-J9D866ESIJ2
+     84.252.66.233      AS200823   MHost LLC                    BG  SSL:WIN-J9D866ESIJ2
+     92.118.231.243     AS212171   UOWH LLC                     GB  SSL:WIN-J9D866ESIJ2
+     185.179.189.193    AS44094    Webhost LLC                  RU  SSL:WIN-J9D866ESIJ2
+     193.232.179.64     AS208626   coopertino.ru                RU  SSL:DESKTOP-TCRDU4C
+     95.181.164.26      AS208626   coopertino.ru                RU  SSL:DESKTOP-TCRDU4C
+     109.122.27.147     AS217987   ipbnb                        UA  SSL:WIN-J9D866ESIJ2
+
+💀 VERSCHWUNDEN (55)
+   185.176.222.46     AS39845    2 Cloud Ltd.                 (seit 2026-03-11)
+   192.124.182.3      AS216024   ALEKSEI FEDOROV PR KRUSEVAC  (seit 2026-06-07)
+   194.87.85.211      AS205007   ALEKSEI FEDOROV PR KRUSEVAC  (seit 2026-11-08)
+   48.102.138.9       AS219337   Ace Data Centers II, LLC     (seit 2026-11-30)
+   150.241.124.36     AS218731   Andris Jakovlevs             (seit 2026-10-15)
+   89.125.48.68       AS218731   Andris Jakovlevs             (seit 2026-11-30)
+   153.76.204.28      AS218239   Aurorix Networks, Amsterdam. (seit 2026-11-13)
+   45.136.126.12      AS51765    BEAFORT LIMITED              (seit 2026-08-27)
+   194.76.154.33      AS34534    BEAFORT LIMITED              (seit 2026-09-02)
+   212.193.4.143      AS210546   CHSL ONE LTD                 (seit 2026-10-29)
+   2.26.65.106        AS210546   CHSL ONE LTD                 (seit 2026-11-18)
+   198.17.175.244     AS63023    CleanVDS.com LLC             (seit 2026-03-10)
+   5.59.233.23        AS59684    CoProSys a.s.                (seit 2026-04-02)
+   192.162.244.57     AS16262    Datacheap LLC                (seit 2026-03-13)
+   91.210.146.136     AS199479   Datagio Systems Ltd.         (seit 2026-11-13)
+   91.210.146.111     AS199479   Datagio Systems Ltd.         (seit 2026-11-14)
+   94.103.1.184       AS209207   Digital Hosting Provider LLC (seit 2026-11-13)
+   185.23.16.10       AS61272    Dominant Plius UAB           (seit 2026-03-31)
+   2.27.2.225         AS200203   F3CLOUD FRANKFURT            (seit 2026-11-20)
+   62.60.226.44       AS214351   FEMO IT SOLUTIONS LIMITED    (seit 2026-11-30)
+   185.102.139.124    AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-04-21)
+   104.128.139.92     AS200740   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-05-10)
+   103.71.20.41       AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-05-11)
+   185.217.199.108    AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-05-11)
+   185.214.74.193     AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-03-10)
+   89.185.80.20       AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-03-22)
+   185.39.207.63      AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-05-20)
+   147.45.67.52       AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-11-30)
+   95.182.121.249     AS208427   Ildar Gilmutdinov PE         (seit 2026-08-21)
+   62.109.27.166      AS29182    JSC Datacenter               (seit 2026-11-30)
+   144.31.25.141      AS210457   Kyonix Hosting Network       (seit 2026-03-22)
+   193.23.199.165     AS210457   Kyonix Hosting Network       (seit 2026-07-30)
+   95.85.239.43       AS200823   MHost LLC                    (seit 2026-03-10)
+   93.190.247.130     AS200823   MHost LLC                    (seit 2026-07-15)
+   162.246.233.252    AS63023    Marketplace Guru LLC         (seit 2026-09-14)
+   185.163.44.133     AS39798    MivoCloud SRL                (seit 2026-03-12)
+   195.226.192.117    AS201094   Mulgin Alexander Sergeevich  (seit 2026-03-26)
+   45.9.74.95         AS207569   PSERVERS Enterprise Network  (seit 2026-03-10)
+   194.87.24.222      AS218731   Reliable Communications s.r.o. (seit 2026-09-21)
+   179.254.172.251    AS207957   SERV.HOST GROUP LTD          (seit 2026-11-12)
+   195.133.84.8       AS198037   SPACECORE SOLUTION LTD       (seit 2026-07-24)
+   144.31.138.208     AS213520   Senko Digital LLC            (seit 2026-05-08)
+   45.86.61.230       AS212171   UOWH LLC                     (seit 2026-09-19)
+   45.145.12.115      AS212171   UOWH LLC                     (seit 2026-10-01)
+   185.99.97.77       AS212171   UOWH LLC                     (seit 2026-11-14)
+   92.118.230.40      AS212171   UOWH LLC                     (seit 2026-11-30)
+   77.91.123.162      AS212171   UOWH LLC                     (seit 2026-11-30)
+   87.120.216.48      AS213887   WAIcore Ltd                  (seit 2026-05-21)
+   45.155.52.66       AS44094    Webhost LLC                  (seit 2026-10-18)
+   144.31.142.122     AS215590   Xorek.Cloud Frankfurt        (seit 2026-11-18)
+   193.232.179.170    AS208626   coopertino.ru                (seit 2026-07-22)
+   45.129.97.96       AS201094   gmhost Mulgin Alexander Sergeevich (seit 2026-03-14)
+   109.122.27.132     AS48031    ipbnb                        (seit 2026-10-19)
+   187.52.43.58       AS217987   ipbnb                        (seit 2026-11-23)
+   194.28.226.123     AS216127   nuxt.cloud hosting provider  (seit 2026-05-14)
+
+🔀 ASN-MIGRATIONEN (3)
+   147.45.216.47 | AS213843 Koara International Limited → AS213529 Koara International Limited
+   138.249.133.136 | AS63023 Costel Savulescu → AS217987 Xyber Wave Trade & Marketing - FZCO
+   95.81.122.126 | AS39308 Hamara System Tabriz Engineering Company → AS205090 FIRST SERVER, SOCIEDAD LIMITADA
+
+🔑 ZERTIFIKAT-WECHSEL (18)
+   185.207.15.203 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   178.171.122.221 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   147.45.216.47 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   45.136.57.225 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   84.21.189.250 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   185.78.76.171 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   109.107.171.9 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   147.45.199.149 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   154.83.148.144 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   5.154.181.202 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.105.88.139 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.137.66.200 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.89.65.238 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   85.137.253.151 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   80.76.42.242 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   95.81.122.126 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.163.47.67 | Old CN: WIN-G41DBFCLUCM → New CN: WIN-G41DBFCLUCM
+   5.181.158.35 | Old CN: WIN-BRJSRHN6H0C → New CN: WIN-3PDL6MDD6NG
+
+📡 TOP ASNs (aktive Hosts)
+   AS212171   UOWH LLC                     147 Hosts  ██████████████████████████████
+   AS208626   coopertino.ru                 55 Hosts  ██████████████████████████████
+   AS209207   Digital Hosting Provider LLC  54 Hosts  ██████████████████████████████
+   AS204601   Podaon SIA                    42 Hosts  ██████████████████████████████
+   AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP  42 Hosts  ██████████████████████████████
+   AS205090   FIRST SERVER, SOCIEDAD LIMITADA  37 Hosts  ██████████████████████████████
+   AS39798    MivoCloud SRL                 36 Hosts  ██████████████████████████████
+   AS57271    BitWeb LLC                    34 Hosts  ██████████████████████████████
+   AS204490   Contel OOO                    34 Hosts  ██████████████████████████████
+   AS63023    CleanVDS.com LLC              31 Hosts  ██████████████████████████████
+
+==============================================================

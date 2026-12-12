@@ -1,0 +1,89 @@
+==============================================================
+  NetSupport RAT Infrastructure Hunter — 2026-12-13
+==============================================================
+
+📊 GESAMT AKTIVE HOSTS: 1291
+
+🔴 NEU HEUTE (9)
+     189.74.97.98       AS35682    BEST INTERNET SOLUTION XK    BR  SSL:WIN-J9D866ESIJ2
+     193.233.75.240     AS209207   Digital Hosting Provider LLC DE  SSL:DESKTOP-TCRDU4C
+     72.51.56.181       AS398019   Dynu Systems Incorporated    CA  SSL:WIN-J9D866ESIJ2
+     185.125.50.164     AS215730   H2NEXUS LTD                  DE  SSL:WIN-J9D866ESIJ2
+     88.151.114.19      AS50214    QWARTA LLC                   RU  SSL:WIN-J9D866ESIJ2
+     13.143.185.77      AS207957   SERV.HOST GROUP LTD          US  SSL:WIN-J9D866ESIJ2
+     87.247.142.134     AS208626   ServTech LLC                 RU  SSL:WIN-J9D866ESIJ2
+     48.102.132.240     AS215590   Xorek.Cloud Amsterdam        US  SSL:WIN-J9D866ESIJ2
+     103.160.59.159     AS217987   Xyber Wave Trade & Marketing - FZCO RU  SSL:WIN-J9D866ESIJ2
+
+💀 VERSCHWUNDEN (45)
+   185.231.244.216    AS208427   Argotel ltd.                 (seit 2026-04-08)
+   45.128.60.124      AS51765    BEAFORT LIMITED              (seit 2026-08-23)
+   194.76.147.73      AS34534    BEAFORT LIMITED              (seit 2026-11-29)
+   45.138.159.232     AS35682    BEST INTERNET SOLUTION XK    (seit 2026-04-03)
+   213.21.236.191     AS215590   Cloud Hosting Solutions, Limited. (seit 2026-03-12)
+   46.8.255.43        AS204490   Contel OOO                   (seit 2026-03-10)
+   46.8.220.243       AS204490   Contel OOO                   (seit 2026-03-20)
+   46.8.220.26        AS204490   Contel OOO                   (seit 2026-06-23)
+   46.8.220.221       AS204490   Contel OOO                   (seit 2026-10-11)
+   92.38.48.47        AS42447    EQU Technologies LLP         (seit 2026-03-17)
+   93.170.73.167      AS42447    EQU Technologies LLP         (seit 2026-03-24)
+   92.38.48.44        AS42447    EQU Technologies LLP         (seit 2026-05-10)
+   109.172.54.97      AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-03-10)
+   81.19.140.25       AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-07-21)
+   5.181.3.12         AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-10-01)
+   45.88.160.7        AS63023    GLOBALTELEHOST Corp.         (seit 2026-08-12)
+   185.244.40.48      AS57043    Izitell Cloud - FZCO         (seit 2026-07-15)
+   108.165.164.38     AS210457   Kyonix Networks Limited      (seit 2026-03-20)
+   2.27.60.58         AS210457   Kyonix Networks Limited      (seit 2026-12-01)
+   185.91.126.94      AS211971   LLP Triest                   (seit 2026-07-15)
+   31.202.132.59      AS34700    Maxnet LLC, Kharkiv          (seit 2026-03-12)
+   45.142.30.61       AS215428   Mykyta Skorobohatko          (seit 2026-07-16)
+   45.142.30.6        AS215428   Mykyta Skorobohatko          (seit 2026-08-04)
+   85.137.253.253     AS215428   Mykyta Skorobohatko          (seit 2026-10-01)
+   45.142.30.80       AS215428   Mykyta Skorobohatko          (seit 2026-10-11)
+   85.137.252.86      AS215428   Mykyta Skorobohatko          (seit 2026-12-02)
+   194.67.210.77      AS209641   PSERVERS Enterprise Network  (seit 2026-03-14)
+   45.89.67.80        AS209641   PSERVERS Enterprise Network  (seit 2026-03-31)
+   185.51.247.240     AS204601   Podaon SIA                   (seit 2026-04-05)
+   79.174.12.77       AS29182    RU-JSCIOT JSC IOT            (seit 2026-12-01)
+   91.196.32.122      AS207957   SERV.HOST GROUP LTD          (seit 2026-03-20)
+   64.188.89.95       AS207957   SERV.HOST GROUP LTD          (seit 2026-11-11)
+   91.196.32.232      AS207957   SERV.HOST GROUP LTD          (seit 2026-11-21)
+   179.254.188.87     AS207957   SERV.HOST GROUP LTD          (seit 2026-11-30)
+   185.197.160.53     AS60144    UA-Hosting SIA               (seit 2026-03-13)
+   185.207.14.75      AS212171   UOWH LLC                     (seit 2026-07-14)
+   185.99.97.96       AS212171   UOWH LLC                     (seit 2026-12-02)
+   95.85.232.132      AS213887   WAIcore Ltd                  (seit 2026-03-28)
+   185.179.188.31     AS44094    Webhost LLC                  (seit 2026-05-09)
+   144.31.186.40      AS215590   Xorek.Cloud Frankfurt        (seit 2026-03-10)
+   150.241.96.150     AS215590   Xorek.Cloud Frankfurt        (seit 2026-11-04)
+   193.232.179.193    AS208626   coopertino.ru                (seit 2026-10-05)
+   109.122.27.142     AS48031    ipbnb                        (seit 2026-12-02)
+   2.26.84.205        AS215439   play2go.cloud - Cheap and reliable hosting (seit 2026-06-29)
+   64.188.124.14      AS213877   u1host ltd                   (seit 2026-03-26)
+
+🔑 ZERTIFIKAT-WECHSEL (10)
+   45.128.149.31 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   46.8.221.194 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   89.218.187.165 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   77.91.102.32 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   85.209.88.148 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.142.30.129 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   109.122.196.119 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   109.248.11.104 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   89.105.201.34 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   84.252.75.200 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+
+📡 TOP ASNs (aktive Hosts)
+   AS212171   UOWH LLC                     147 Hosts  ██████████████████████████████
+   AS209207   Digital Hosting Provider LLC  55 Hosts  ██████████████████████████████
+   AS208626   coopertino.ru                 54 Hosts  ██████████████████████████████
+   AS204601   Podaon SIA                    47 Hosts  ██████████████████████████████
+   AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP  40 Hosts  ██████████████████████████████
+   AS205090   FIRST SERVER, SOCIEDAD LIMITADA  39 Hosts  ██████████████████████████████
+   AS39798    MivoCloud SRL                 36 Hosts  ██████████████████████████████
+   AS57271    BitWeb LLC                    34 Hosts  ██████████████████████████████
+   AS204490   Contel OOO                    32 Hosts  ██████████████████████████████
+   AS63023    CleanVDS.com LLC              31 Hosts  ██████████████████████████████
+
+==============================================================

@@ -1,0 +1,533 @@
+==============================================================
+  NetSupport RAT Infrastructure Hunter — 2026-12-23
+==============================================================
+
+📊 GESAMT AKTIVE HOSTS: 1305
+
+🔴 NEU HEUTE (86)
+     46.28.68.141       AS21100    * As an ISP, we provide hosting, virtual, and dedicated servers. UA  SSL:WIN-J9D866ESIJ2
+     48.102.33.117      AS219337   Ace Data Centers II, LLC     US  SSL:WIN-J9D866ESIJ2
+     48.102.50.162      AS207957   Ace Data Centers II, LLC     US  SSL:WIN-J9D866ESIJ2
+     31.77.168.117      AS218731   Andris Jakovlevs             GB  SSL:WIN-J9D866ESIJ2
+     153.52.65.29       AS26383    Baxet Group Inc.             US  SSL:DESKTOP-TCRDU4C
+     31.76.41.43        AS210546   CHSL ONE LTD                 GB  SSL:WIN-J9D866ESIJ2
+     193.233.82.223     AS209207   Digital Hosting Provider LLC US  SSL:DESKTOP-TCRDU4C
+     138.124.126.89     AS209207   Digital Hosting Provider LLC RS  SSL:DESKTOP-TCRDU4C
+     138.124.79.231     AS209207   Digital Hosting Provider LLC FR  SSL:DESKTOP-TCRDU4C
+     193.233.126.97     AS209207   Digital Hosting Provider LLC NL  SSL:DESKTOP-TCRDU4C
+     193.233.82.51      AS209207   Digital Hosting Provider LLC US  SSL:DESKTOP-TCRDU4C
+     94.103.1.211       AS209207   Digital Hosting Provider LLC MD  SSL:DESKTOP-TCRDU4C
+     193.233.82.25      AS209207   Digital Hosting Provider LLC US  SSL:DESKTOP-TCRDU4C
+     153.80.249.28      AS209207   Digital Hosting Provider LLC US  SSL:WIN-J9D866ESIJ2
+     193.233.198.191    AS209207   Digital Hosting Provider LLC US  SSL:WIN-J9D866ESIJ2
+     85.137.164.75      AS62212    EE SmartApe OU               ES  SSL:WIN-J9D866ESIJ2
+     141.133.172.62     AS62212    EE SmartApe OU               US  SSL:WIN-J9D866ESIJ2
+     85.137.164.4       AS62212    EE SmartApe OU               ES  SSL:WIN-J9D866ESIJ2
+     48.102.7.126       AS200203   F3CLOUD FRANKFURT            US  SSL:WIN-J9D866ESIJ2
+     84.252.74.7        AS205090   FIRST SERVER, SOCIEDAD LIMITADA RU  SSL:WIN-J9D866ESIJ2
+     185.128.105.102    AS205090   FIRST SERVER, SOCIEDAD LIMITADA RU  SSL:WIN-J9D866ESIJ2
+     78.153.155.139     AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP RU  SSL:WIN-J9D866ESIJ2
+     91.219.23.39       AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP DE  SSL:WIN-J9D866ESIJ2
+     201.58.147.93      AS63023    GTHost                       BR  SSL:WIN-J9D866ESIJ2
+     193.202.84.68      AS202226   Great Flower                 US  SSL:WIN-J9D866ESIJ2
+     195.123.240.188    AS204957   Green Floid LLC              US  SSL:WIN-J9D866ESIJ2
+     185.125.50.177     AS215730   H2NEXUS CLOUD SERVICES - FZCO DE  SSL:WIN-J9D866ESIJ2
+     185.125.50.161     AS215730   H2NEXUS CLOUD SERVICES - FZCO DE  SSL:WIN-J9D866ESIJ2
+     191.217.215.107    AS215730   H2NEXUS CLOUD SERVICES FZCO  BR  SSL:WIN-J9D866ESIJ2
+     191.217.215.15     AS215730   H2NEXUS CLOUD SERVICES FZCO  BR  SSL:WIN-J9D866ESIJ2
+     191.217.215.106    AS215730   H2NEXUS CLOUD SERVICES FZCO  BR  SSL:WIN-J9D866ESIJ2
+     191.217.215.108    AS215730   H2NEXUS CLOUD SERVICES FZCO  BR  SSL:WIN-J9D866ESIJ2
+     87.120.126.193     AS215730   H2NEXUS LTD                  TR  SSL:WIN-J9D866ESIJ2
+     185.125.50.190     AS215730   H2NEXUS LTD                  DE  SSL:WIN-J9D866ESIJ2
+     212.109.194.205    AS29182    JSC Datacenter               RU  SSL:WIN-J9D866ESIJ2
+     83.220.170.248     AS29182    JSC Datacenter               RU  SSL:WIN-J9D866ESIJ2
+     185.43.5.181       AS29182    JSC Datacenter               RU  SSL:WIN-J9D866ESIJ2
+     185.186.140.237    AS204490   Kontel LLC                   RU  SSL:WIN-J9D866ESIJ2
+     150.241.66.88      AS210457   Kyonix Networks Limited      SE  SSL:WIN-J9D866ESIJ2
+     193.5.250.150      AS200823   MHost LLC                    FR  SSL:WIN-J9D866ESIJ2
+     193.5.250.165      AS200823   MHost LLC                    FR  SSL:WIN-J9D866ESIJ2
+     5.104.73.238       AS200823   MHost LLC                    NL  SSL:WIN-J9D866ESIJ2
+     162.246.232.240    AS63023    Marketplace Guru LLC         US  SSL:DESKTOP-2NFCDE2
+     185.163.47.75      AS39798    MivoCloud SRL                MD  SSL:WIN-BAJD6AHP91I
+     185.86.79.238      AS201094   Mulgin Alexander Sergeevich  UA  SSL:WIN-J9D866ESIJ2
+     45.128.234.6       AS215428   Mykyta Skorobohatko          NL  SSL:WIN-J9D866ESIJ2
+     85.137.252.210     AS215428   Mykyta Skorobohatko          ES  SSL:WIN-J9D866ESIJ2
+     193.148.57.16      AS218688   Neterra Ltd.                 FR  SSL:WIN-J9D866ESIJ2
+     193.148.56.38      AS218688   Neterra Ltd.                 FR  SSL:WIN-J9D866ESIJ2
+     193.148.56.34      AS218688   Neterra Ltd.                 FR  SSL:WIN-J9D866ESIJ2
+     132.243.202.18     AS216300   New Hosting Technologies LLC US  SSL:WIN-J9D866ESIJ2
+     94.159.114.221     AS216300   New Hosting Technologies LLC FI  SSL:WIN-J9D866ESIJ2
+     94.159.114.230     AS216300   New Hosting Technologies LLC FI  SSL:WIN-J9D866ESIJ2
+     132.243.202.10     AS216300   New Hosting Technologies LLC US  SSL:WIN-J9D866ESIJ2
+     77.105.130.82      AS216300   New Hosting Technologies LLC RU  SSL:WIN-J9D866ESIJ2
+     132.243.202.17     AS216300   New Hosting Technologies LLC US  SSL:WIN-J9D866ESIJ2
+     132.243.202.86     AS216300   New Hosting Technologies LLC US  SSL:WIN-J9D866ESIJ2
+     132.243.202.82     AS216300   New Hosting Technologies LLC US  SSL:WIN-J9D866ESIJ2
+     83.143.112.23      AS215439   PLAY2GO INTERNATIONAL LIMITED FI  SSL:WIN-J9D866ESIJ2
+     185.5.250.12       AS209641   PSERVERS Enterprise Network  RU  SSL:WIN-J9D866ESIJ2
+     48.102.217.176     AS207957   SERV.HOST GROUP LTD          US  SSL:WIN-J9D866ESIJ2
+     48.102.49.244      AS207957   SERV.HOST GROUP LTD          US  SSL:WIN-J9D866ESIJ2
+     2.26.89.121        AS207957   SERV.HOST GROUP LTD          GB  SSL:WIN-J9D866ESIJ2
+     150.241.100.205    AS207957   SERV.HOST GROUP LTD          DE  SSL:WIN-J9D866ESIJ2
+     2.26.11.29         AS207957   SERV.HOST GROUP LTD          GB  SSL:WIN-J9D866ESIJ2
+     31.76.83.46        AS207957   SERV.HOST GROUP LTD          GB  SSL:WIN-J9D866ESIJ2
+     166.1.144.71       AS218239   StackPath ABC, LLC           US  SSL:WIN-J9D866ESIJ2
+     166.1.144.146      AS218239   StackPath ABC, LLC           US  SSL:WIN-J9D866ESIJ2
+     45.145.12.109      AS212171   UOWH LLC                     NL  SSL:DESKTOP-TCRDU4C
+     92.118.232.254     AS212171   UOWH LLC                     GB  SSL:WIN-J9D866ESIJ2
+     45.86.63.30        AS212171   UOWH LLC                     GB  SSL:WIN-J9D866ESIJ2
+     45.13.186.129      AS218688   WULDI LLC                    NL  SSL:WIN-J9D866ESIJ2
+     2.26.20.135        AS215590   Xorek.Cloud Amsterdam        GB  SSL:WIN-J9D866ESIJ2
+     150.241.123.66     AS215590   Xorek.Cloud Frankfurt        DE  SSL:WIN-J9D866ESIJ2
+     178.171.122.32     AS208626   coopertino.ru                RU  SSL:DESKTOP-2NFCDE2
+     193.232.179.2      AS208626   coopertino.ru                RU  SSL:DESKTOP-TCRDU4C
+     194.190.70.249     AS208626   coopertino.ru                RU  SSL:DESKTOP-TCRDU4C
+     193.232.179.71     AS208626   coopertino.ru                RU  SSL:DESKTOP-TCRDU4C
+     194.190.70.55      AS208626   coopertino.ru                RU  SSL:DESKTOP-TCRDU4C
+     191.44.121.62      AS63023    ipbnb                        US  SSL:WIN-J9D866ESIJ2
+     187.52.43.3        AS217987   ipbnb                        BR  SSL:WIN-J9D866ESIJ2
+     201.3.227.3        AS63023    ipbnb                        BR  SSL:WIN-J9D866ESIJ2
+     201.7.17.7         AS63023    ipbnb                        BR  SSL:WIN-J9D866ESIJ2
+     187.52.43.111      AS217987   ipbnb                        BR  SSL:WIN-J9D866ESIJ2
+     187.52.43.24       AS217987   ipbnb                        BR  SSL:WIN-J9D866ESIJ2
+     109.122.31.6       AS63023    ipbnb                        UA  SSL:WIN-J9D866ESIJ2
+
+💀 VERSCHWUNDEN (293)
+   217.12.219.64      AS21100    * As ISP we provide hosting, virtual, and dedicated servers. (seit 2026-10-15)
+   82.118.16.61       AS21100    * As ISP we provide hosting, virtual, and dedicated servers. (seit 2026-10-29)
+   64.188.81.8        AS209693   1Cent Host                   (seit 2026-03-10)
+   95.85.245.150      AS209693   1Cent Host                   (seit 2026-03-11)
+   64.188.79.172      AS209693   1Cent Host                   (seit 2026-05-20)
+   77.73.131.8        AS210644   AEZA GROUP LLC               (seit 2026-03-10)
+   89.185.85.165      AS210644   AEZA GROUP LLC               (seit 2026-03-18)
+   79.137.248.93      AS210644   AEZA GROUP LLC               (seit 2026-03-22)
+   193.38.235.190     AS216024   ALEKSEI FEDOROV PR KRUSEVAC  (seit 2026-04-01)
+   194.87.85.49       AS205007   ALEKSEI FEDOROV PR KRUSEVAC  (seit 2026-11-30)
+   150.241.115.216    AS215590   Ace Data Centers II, LLC     (seit 2026-03-10)
+   48.102.49.224      AS207957   Ace Data Centers II, LLC     (seit 2026-12-07)
+   48.102.3.173       AS200203   Ace Data Centers II, LLC     (seit 2026-12-09)
+   48.102.138.219     AS219337   Ace Data Centers II, LLC     (seit 2026-12-10)
+   31.77.138.101      AS218731   Andris Jakovlevs             (seit 2026-06-26)
+   31.77.170.209      AS218731   Andris Jakovlevs             (seit 2026-10-18)
+   31.77.57.1         AS218731   Andris Jakovlevs             (seit 2026-11-14)
+   31.76.110.20       AS218239   Aurorix Networks, Amsterdam. (seit 2026-06-28)
+   45.86.66.104       AS51765    BEAFORT LIMITED              (seit 2026-08-07)
+   85.208.119.29      AS51765    BEAFORT LIMITED              (seit 2026-09-12)
+   45.66.163.42       AS51765    BEAFORT LIMITED              (seit 2026-10-18)
+   45.86.66.205       AS51765    BEAFORT LIMITED              (seit 2026-10-26)
+   185.217.131.93     AS35682    BEST INTERNET SOLUTION XK    (seit 2026-03-12)
+   194.87.141.17      AS198071   Berch Solutions Limited      (seit 2026-08-31)
+   45.90.46.17        AS57271    BitWeb LLC                   (seit 2026-03-19)
+   45.90.46.218       AS57271    BitWeb LLC                   (seit 2026-03-24)
+   45.90.46.118       AS57271    BitWeb LLC                   (seit 2026-05-21)
+   85.202.87.26       AS57271    BitWeb LLC                   (seit 2026-05-23)
+   31.24.251.8        AS57271    BitWeb LLC                   (seit 2026-06-18)
+   45.90.46.182       AS57271    BitWeb LLC                   (seit 2026-11-14)
+   45.133.235.45      AS57271    BitWeb LLC                   (seit 2026-11-22)
+   45.137.190.216     AS57271    BitWeb LLC                   (seit 2026-11-23)
+   45.137.190.188     AS57271    BitWeb LLC                   (seit 2026-11-24)
+   45.137.190.200     AS57271    BitWeb LLC                   (seit 2026-11-24)
+   85.202.87.198      AS57271    BitWeb LLC                   (seit 2026-11-25)
+   45.137.190.176     AS57271    BitWeb LLC                   (seit 2026-11-25)
+   85.202.87.244      AS57271    BitWeb LLC                   (seit 2026-11-26)
+   81.16.141.161      AS57271    BitWeb LLC                   (seit 2026-11-26)
+   212.192.31.46      AS210546   CHSL ONE LTD                 (seit 2026-03-10)
+   195.133.64.46      AS210546   CHSL ONE LTD                 (seit 2026-03-10)
+   198.17.175.186     AS63023    CleanVDS.com LLC             (seit 2026-08-18)
+   109.237.96.106     AS210546   Cloud Hosting Solutions, Limited. (seit 2026-07-08)
+   46.8.220.153       AS204490   Contel OOO                   (seit 2026-03-10)
+   109.248.11.104     AS204490   Contel OOO                   (seit 2026-03-10)
+   46.8.221.36        AS204490   Contel OOO                   (seit 2026-03-18)
+   46.8.220.12        AS204490   Contel OOO                   (seit 2026-03-24)
+   46.8.220.230       AS204490   Contel OOO                   (seit 2026-04-01)
+   46.8.19.163        AS204490   Contel OOO                   (seit 2026-04-06)
+   46.8.220.32        AS204490   Contel OOO                   (seit 2026-04-08)
+   109.248.11.192     AS204490   Contel OOO                   (seit 2026-04-21)
+   46.8.220.157       AS204490   Contel OOO                   (seit 2026-06-14)
+   46.8.220.240       AS204490   Contel OOO                   (seit 2026-07-19)
+   46.8.220.141       AS204490   Contel OOO                   (seit 2026-08-07)
+   46.8.19.49         AS204490   Contel OOO                   (seit 2026-09-21)
+   46.8.255.210       AS204490   Contel OOO                   (seit 2026-10-07)
+   138.226.237.41     AS219200   Cryphora Limited             (seit 2026-03-16)
+   193.233.126.20     AS209207   Digital Hosting Provider LLC (seit 2026-03-10)
+   185.112.59.209     AS209207   Digital Hosting Provider LLC (seit 2026-10-17)
+   138.124.126.35     AS209207   Digital Hosting Provider LLC (seit 2026-10-28)
+   94.103.1.139       AS209207   Digital Hosting Provider LLC (seit 2026-11-12)
+   147.45.61.220      AS209207   Digital Hosting Provider LLC (seit 2026-11-23)
+   138.124.79.27      AS209207   Digital Hosting Provider LLC (seit 2026-11-27)
+   147.45.61.31       AS209207   Digital Hosting Provider LLC (seit 2026-12-10)
+   144.31.127.40      AS215590   DpkgSoft International Limited (seit 2026-12-05)
+   207.174.3.171      AS398019   Dynu Systems Incorporated    (seit 2026-06-23)
+   172.81.61.150      AS398019   Dynu Systems Incorporated    (seit 2026-07-25)
+   172.81.60.109      AS398019   Dynu Systems Incorporated    (seit 2026-10-24)
+   172.81.61.139      AS398019   Dynu Systems Incorporated    (seit 2026-12-06)
+   162.216.240.147    AS398019   Dynu Systems Incorporated    (seit 2026-12-11)
+   91.199.154.36      AS62212    EE SmartApe OU               (seit 2026-03-10)
+   91.184.249.135     AS62212    EE SmartApe OU               (seit 2026-12-06)
+   141.133.172.228    AS62212    EE SmartApe OU               (seit 2026-12-07)
+   141.133.172.218    AS62212    EE SmartApe OU               (seit 2026-12-11)
+   93.170.73.23       AS42447    EQU Technologies LLP         (seit 2026-03-28)
+   92.38.49.154       AS42447    EQU Technologies LLP         (seit 2026-03-31)
+   93.171.232.205     AS42447    EQU Technologies LLP         (seit 2026-10-14)
+   92.38.48.202       AS42447    EQU Technologies LLP         (seit 2026-10-15)
+   92.38.49.229       AS42447    EQU Technologies LLP         (seit 2026-12-10)
+   217.60.32.12       AS215211   ExpressHost Ltd              (seit 2026-11-25)
+   185.128.105.168    AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-10)
+   185.221.162.183    AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-10)
+   95.81.121.131      AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-10)
+   103.71.20.26       AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-18)
+   185.105.88.139     AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-20)
+   45.90.218.125      AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-20)
+   185.232.170.108    AS204339   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-24)
+   185.217.199.144    AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-26)
+   95.81.122.126      AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-26)
+   185.103.109.154    AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-29)
+   45.89.65.238       AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-04-03)
+   193.168.227.24     AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-04-13)
+   185.103.109.209    AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-04-21)
+   84.252.73.240      AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-04-21)
+   95.81.121.233      AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-05-10)
+   45.9.73.161        AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-05-14)
+   185.128.105.61     AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-07-24)
+   185.128.107.249    AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-08-10)
+   46.17.105.137      AS214602   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-09-12)
+   84.252.74.65       AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-10-18)
+   45.95.203.44       AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-12-09)
+   46.29.26.62        AS132359   FortiCore Digital SAS        (seit 2026-09-24)
+   185.177.238.49     AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-03-10)
+   185.39.207.54      AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-03-10)
+   194.87.31.18       AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-03-11)
+   185.39.207.153     AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-03-20)
+   45.148.101.231     AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-03-24)
+   185.39.207.87      AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-04-04)
+   185.39.207.63      AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-05-20)
+   45.95.232.38       AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-12-09)
+   87.251.69.10       AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-12-10)
+   217.12.210.17      AS15626    GREEN FLOID LLC              (seit 2026-03-10)
+   185.14.31.44       AS21100    GREEN FLOID LLC              (seit 2026-12-10)
+   45.129.96.46       AS208440   GmhostGrupp OU               (seit 2026-04-02)
+   216.87.53.83       AS208440   GmhostGrupp OU               (seit 2026-11-26)
+   185.234.114.250    AS211971   Goodhost.KZ LLP              (seit 2026-03-10)
+   195.123.241.206    AS204957   Green Floid LLC              (seit 2026-03-10)
+   195.123.244.236    AS204957   Green Floid LLC              (seit 2026-09-04)
+   82.117.253.42      AS8254     Green Floid LLC              (seit 2026-11-28)
+   195.123.227.76     AS59729    Green Floid LLC              (seit 2026-12-06)
+   144.31.0.107       AS215730   H2NEXUS CLOUD SERVICES FZCO  (seit 2026-03-12)
+   191.217.215.54     AS215730   H2NEXUS CLOUD SERVICES FZCO  (seit 2026-12-12)
+   109.120.137.218    AS215730   H2NEXUS LTD                  (seit 2026-03-26)
+   45.144.53.246      AS215730   H2NEXUS LTD                  (seit 2026-09-11)
+   95.217.146.253     AS24940    HOS-2566228                  (seit 2026-03-27)
+   185.246.154.60     AS50098    Happy Technologies LLC       (seit 2026-12-09)
+   176.53.158.9       AS153622   Hop Bilisim Teknolojileri Anonim Sirketi (seit 2026-12-03)
+   176.126.166.13     AS59684    Hoster kg, Ltd.              (seit 2026-04-06)
+   176.126.166.198    AS59684    Hoster kg, Ltd.              (seit 2026-07-08)
+   147.45.198.105     AS212701   Hostinux Limited             (seit 2026-03-10)
+   147.45.198.207     AS212701   Hostinux Limited             (seit 2026-10-23)
+   152.234.216.200    AS212701   Hostinux Limited             (seit 2026-12-01)
+   185.239.49.114     AS42474    IL SmartApe OU               (seit 2026-06-30)
+   45.128.150.195     AS21100    ISPLEVEL NETWORK             (seit 2026-12-10)
+   185.82.219.176     AS59729    ITLDC EU2.SOF Datacenter Network (seit 2026-03-10)
+   23.27.197.27       AS63023    InterLIR LLC                 (seit 2026-11-26)
+   45.12.4.68         AS212872   Internet Hosting LLC         (seit 2026-03-10)
+   45.12.6.213        AS212872   Internet Hosting LLC         (seit 2026-04-11)
+   185.244.41.67      AS204490   Izitell Cloud - FZCO         (seit 2026-03-28)
+   85.137.251.16      AS57043    Izitell Cloud - FZCO         (seit 2026-07-29)
+   185.244.43.68      AS204490   Izitell Cloud - FZCO         (seit 2026-11-09)
+   188.130.226.13     AS57043    Izitell Cloud - FZCO         (seit 2026-11-28)
+   109.248.17.114     AS57043    Izitell Cloud - FZCO         (seit 2026-11-30)
+   62.109.18.145      AS29182    JSC Datacenter               (seit 2026-11-25)
+   83.220.170.9       AS29182    JSC Datacenter               (seit 2026-12-04)
+   91.240.87.246      AS29182    JSC Datacenter               (seit 2026-12-05)
+   149.154.64.212     AS29182    JSC IOT                      (seit 2026-10-21)
+   185.186.140.156    AS204490   Kontel LLC                   (seit 2026-05-22)
+   185.186.140.212    AS204490   Kontel LLC                   (seit 2026-10-29)
+   193.23.199.36      AS210457   Kyonix Hosting Network       (seit 2026-03-10)
+   193.23.199.182     AS210457   Kyonix Hosting Network       (seit 2026-03-16)
+   2.27.63.30         AS210457   Kyonix Networks Limited      (seit 2026-07-29)
+   150.241.66.226     AS210457   Kyonix Networks Limited      (seit 2026-08-03)
+   2.26.252.25        AS210457   Kyonix Networks Limited      (seit 2026-10-15)
+   191.217.210.19     AS210457   Kyonix Networks Limited      (seit 2026-11-23)
+   188.130.238.98     AS215670   LLP Internet Company First Page (seit 2026-04-17)
+   109.248.247.237    AS215670   LLP Internet Company First Page (seit 2026-09-21)
+   185.91.126.173     AS211971   LLP Triest                   (seit 2026-10-14)
+   185.91.126.164     AS211971   LLP Triest                   (seit 2026-11-22)
+   185.91.126.130     AS211971   LLP Triest                   (seit 2026-12-01)
+   185.91.126.228     AS211971   LLP Triest                   (seit 2026-12-10)
+   77.73.129.119      AS201814   MEVSPACE sp. z o.o.          (seit 2026-03-20)
+   45.153.219.33      AS200823   MHost LLC                    (seit 2026-08-09)
+   45.151.106.177     AS200823   MHost LLC                    (seit 2026-11-18)
+   5.104.72.157       AS200823   MHost LLC                    (seit 2026-12-01)
+   109.107.168.237    AS200823   MHost LLC                    (seit 2026-12-05)
+   45.131.214.106     AS200823   MHost LLC                    (seit 2026-12-10)
+   103.139.48.219     AS200823   MHost LLC                    (seit 2026-12-12)
+   84.252.66.233      AS200823   MHost LLC                    (seit 2026-12-12)
+   162.246.233.253    AS63023    Marketplace Guru LLC         (seit 2026-08-16)
+   31.202.132.44      AS34700    Maxnet LLC, Kharkiv          (seit 2026-03-10)
+   45.136.56.126      AS208450   Megahost Kazakhstan TOO      (seit 2026-03-26)
+   45.136.56.107      AS208450   Megahost Kazakhstan TOO      (seit 2026-04-08)
+   94.158.246.254     AS39798    MivoCloud SRL                (seit 2026-03-10)
+   5.181.158.2        AS39798    MivoCloud SRL                (seit 2026-09-10)
+   185.86.78.181      AS201094   Mulgin Alexander Sergeevich  (seit 2026-12-03)
+   85.137.253.68      AS215428   Mykyta Skorobohatko          (seit 2026-03-10)
+   85.137.253.151     AS215428   Mykyta Skorobohatko          (seit 2026-03-28)
+   85.137.253.161     AS215428   Mykyta Skorobohatko          (seit 2026-03-28)
+   45.142.30.149      AS215428   Mykyta Skorobohatko          (seit 2026-07-13)
+   147.45.210.202     AS206134   NEKOBYTE INTERNATIONAL LIMITED (seit 2026-03-13)
+   193.148.56.125     AS218688   Neterra Ltd.                 (seit 2026-08-23)
+   193.148.57.33      AS218688   Neterra Ltd.                 (seit 2026-11-18)
+   185.204.109.33     AS204601   NovoServe B.V.               (seit 2026-03-10)
+   89.105.201.34      AS24875    NovoServe B.V.               (seit 2026-03-14)
+   91.208.127.244     AS204601   NovoServe B.V.               (seit 2026-03-20)
+   89.105.223.206     AS24875    NovoServe B.V.               (seit 2026-03-22)
+   86.54.25.9         AS210006   ORG-SMA119-RIPE              (seit 2026-10-04)
+   77.239.125.89      AS215439   PLAY2GO INTERNATIONAL LIMITED (seit 2026-03-22)
+   64.188.66.97       AS215439   PLAY2GO INTERNATIONAL LIMITED (seit 2026-08-15)
+   91.215.85.218      AS200593   PROSPERO OOO                 (seit 2026-05-10)
+   94.232.249.196     AS214927   PSB HOSTING LTD              (seit 2026-03-10)
+   45.89.66.101       AS209641   PSERVERS Enterprise Network  (seit 2026-03-10)
+   94.142.141.230     AS209641   PSERVERS Enterprise Network  (seit 2026-05-22)
+   193.124.191.92     AS209641   PSERVERS Enterprise Network  (seit 2026-07-08)
+   185.117.153.118    AS209641   PSERVERS Enterprise Network  (seit 2026-12-06)
+   185.87.49.57       AS209641   PSERVERS Enterprise Network  (seit 2026-12-11)
+   80.85.141.201      AS204601   Peetinvest B.V.              (seit 2026-03-15)
+   185.206.214.2      AS204601   Podaon SIA                   (seit 2026-03-10)
+   185.213.211.109    AS204601   Podaon SIA                   (seit 2026-03-10)
+   185.241.55.96      AS204601   Podaon SIA                   (seit 2026-03-10)
+   185.51.246.54      AS204601   Podaon SIA                   (seit 2026-03-10)
+   45.82.68.207       AS204601   Podaon SIA                   (seit 2026-03-10)
+   45.82.69.57        AS204601   Podaon SIA                   (seit 2026-03-10)
+   80.89.239.192      AS24875    Podaon SIA                   (seit 2026-03-10)
+   45.87.1.33         AS204601   Podaon SIA                   (seit 2026-03-10)
+   185.107.237.161    AS204601   Podaon SIA                   (seit 2026-03-12)
+   45.137.66.200      AS204601   Podaon SIA                   (seit 2026-03-13)
+   77.83.173.127      AS204601   Podaon SIA                   (seit 2026-03-13)
+   45.137.66.40       AS204601   Podaon SIA                   (seit 2026-03-16)
+   77.220.214.27      AS204601   Podaon SIA                   (seit 2026-03-18)
+   212.86.109.71      AS204601   Podaon SIA                   (seit 2026-03-18)
+   91.228.56.249      AS204601   Podaon SIA                   (seit 2026-03-20)
+   185.250.204.85     AS204601   Podaon SIA                   (seit 2026-03-26)
+   185.92.149.177     AS204601   Podaon SIA                   (seit 2026-03-31)
+   45.88.79.17        AS204601   Podaon SIA                   (seit 2026-04-02)
+   176.57.70.119      AS204601   Podaon SIA                   (seit 2026-04-11)
+   185.154.15.202     AS204601   Podaon SIA                   (seit 2026-12-02)
+   177.1.193.55       AS197283   PowerRDP Network LTD         (seit 2026-11-25)
+   31.76.101.21       AS197283   PowerRDP Network LTD         (seit 2026-12-10)
+   88.151.114.19      AS50214    QWARTA LLC                   (seit 2026-12-13)
+   84.21.189.152      AS218731   QWINS LTD                    (seit 2026-04-18)
+   64.188.89.189      AS207957   SERV.HOST GROUP LTD          (seit 2026-03-14)
+   94.156.155.22      AS207957   SERV.HOST GROUP LTD          (seit 2026-04-06)
+   31.76.64.198       AS207957   SERV.HOST GROUP LTD          (seit 2026-09-02)
+   179.253.86.57      AS207957   SERV.HOST GROUP LTD          (seit 2026-11-05)
+   48.102.216.194     AS207957   SERV.HOST GROUP LTD          (seit 2026-11-08)
+   179.254.133.64     AS207957   SERV.HOST GROUP LTD          (seit 2026-11-21)
+   13.143.184.141     AS207957   SERV.HOST GROUP LTD          (seit 2026-11-22)
+   48.102.219.75      AS207957   SERV.HOST GROUP LTD          (seit 2026-11-24)
+   179.254.133.115    AS207957   SERV.HOST GROUP LTD          (seit 2026-12-02)
+   185.170.153.239    AS207957   SERV.HOST GROUP LTD          (seit 2026-12-02)
+   48.102.213.237     AS207957   SERV.HOST GROUP LTD          (seit 2026-12-05)
+   48.102.216.97      AS207957   SERV.HOST GROUP LTD          (seit 2026-12-11)
+   87.247.142.134     AS208626   ServTech LLC                 (seit 2026-12-13)
+   45.87.104.219      AS212872   Skystark LLC                 (seit 2026-08-02)
+   91.231.182.82      AS214379   South Park Networks LLC      (seit 2026-03-23)
+   80.76.42.242       AS212913   TIME-HOST-NET                (seit 2026-05-10)
+   45.151.139.240     AS212913   TIME-HOST-NET                (seit 2026-07-17)
+   45.151.139.108     AS212913   TIME-HOST-NET                (seit 2026-10-30)
+   45.140.19.19       AS212913   Time-Host Ltd                (seit 2026-06-12)
+   45.140.19.6        AS212913   Time-Host Ltd                (seit 2026-07-01)
+   193.42.110.201     AS60144    UA-Hosting SIA               (seit 2026-03-18)
+   77.91.123.35       AS212171   UOWH LLC                     (seit 2026-06-14)
+   77.91.101.253      AS212171   UOWH LLC                     (seit 2026-07-12)
+   185.207.15.229     AS212171   UOWH LLC                     (seit 2026-07-25)
+   77.91.100.33       AS212171   UOWH LLC                     (seit 2026-07-29)
+   45.86.62.62        AS212171   UOWH LLC                     (seit 2026-09-11)
+   45.86.61.20        AS212171   UOWH LLC                     (seit 2026-09-14)
+   45.86.62.34        AS212171   UOWH LLC                     (seit 2026-09-15)
+   45.86.64.160       AS212171   UOWH LLC                     (seit 2026-09-18)
+   185.99.97.12       AS212171   UOWH LLC                     (seit 2026-09-23)
+   45.86.64.246       AS212171   UOWH LLC                     (seit 2026-09-25)
+   45.145.12.51       AS212171   UOWH LLC                     (seit 2026-09-28)
+   45.145.12.24       AS212171   UOWH LLC                     (seit 2026-10-11)
+   5.253.57.20        AS212171   UOWH LLC                     (seit 2026-10-18)
+   45.86.62.2         AS212171   UOWH LLC                     (seit 2026-10-19)
+   185.166.154.235    AS212171   UOWH LLC                     (seit 2026-10-30)
+   185.166.155.251    AS212171   UOWH LLC                     (seit 2026-11-12)
+   185.166.153.251    AS212171   UOWH LLC                     (seit 2026-11-12)
+   2.26.122.96        AS201988   VPSPay Networks LTD          (seit 2026-08-30)
+   185.102.115.166    AS218688   WULDI LLC                    (seit 2026-03-20)
+   95.85.238.11       AS218688   WULDI LLC                    (seit 2026-04-01)
+   185.179.188.67     AS44094    Webhost LLC                  (seit 2026-04-11)
+   48.102.181.169     AS215590   Xorek.Cloud Amsterdam        (seit 2026-11-19)
+   94.141.160.62      AS215590   Xorek.Cloud Frankfurt        (seit 2026-03-14)
+   150.241.116.44     AS215590   Xorek.Cloud Frankfurt        (seit 2026-03-14)
+   150.241.96.101     AS215590   Xorek.Cloud Frankfurt        (seit 2026-04-09)
+   2.27.69.116        AS215590   Xorek.Cloud Frankfurt        (seit 2026-09-29)
+   31.76.230.208      AS215590   Xorek.Cloud Moscow           (seit 2026-12-05)
+   138.249.133.136    AS217987   Xyber Wave Trade & Marketing - FZCO (seit 2026-11-26)
+   103.160.59.159     AS217987   Xyber Wave Trade & Marketing - FZCO (seit 2026-12-13)
+   193.232.179.200    AS208626   coopertino.ru                (seit 2026-07-11)
+   194.190.70.72      AS208626   coopertino.ru                (seit 2026-07-22)
+   194.190.70.61      AS208626   coopertino.ru                (seit 2026-07-26)
+   178.171.122.183    AS208626   coopertino.ru                (seit 2026-08-23)
+   95.181.164.241     AS208626   coopertino.ru                (seit 2026-08-24)
+   194.190.70.112     AS208626   coopertino.ru                (seit 2026-09-13)
+   178.171.122.65     AS208626   coopertino.ru                (seit 2026-09-15)
+   178.171.122.177    AS208626   coopertino.ru                (seit 2026-10-30)
+   5.154.181.202      AS44066    firstcolo GmbH               (seit 2026-03-13)
+   5.154.181.210      AS44066    firstcolo GmbH               (seit 2026-03-26)
+   45.129.98.48       AS201094   gmhost Mulgin Alexander Sergeevich (seit 2026-03-10)
+   45.129.97.222      AS201094   gmhost Mulgin Alexander Sergeevich (seit 2026-03-22)
+   80.66.85.134       AS207957   hostes.io                    (seit 2026-03-13)
+   187.52.43.4        AS217987   ipbnb                        (seit 2026-10-29)
+   201.4.74.31        AS217987   ipbnb                        (seit 2026-11-20)
+   178.251.204.9      AS217987   ipbnb                        (seit 2026-11-21)
+   109.122.27.134     AS217987   ipbnb                        (seit 2026-11-27)
+   178.251.204.37     AS217987   ipbnb                        (seit 2026-12-05)
+   201.3.225.202      AS217987   ipbnb                        (seit 2026-12-10)
+   109.122.27.147     AS217987   ipbnb                        (seit 2026-12-12)
+   95.181.151.28      AS216127   nuxt.cloud hosting provider  (seit 2026-03-12)
+   31.76.21.63        AS215439   play2go.cloud - Cheap and reliable hosting (seit 2026-08-13)
+
+🔀 ASN-MIGRATIONEN (16)
+   185.207.15.184 | AS214238 HOST TELECOM LTD → AS212171 UOWH LLC
+   2.27.130.233 | AS12576 Orange WBC Broadband → AS208450 Megahost Kazakhstan TOO
+   103.101.85.50 | AS214408 Hosted by Internalhost → AS199479 IP Melnikov Ilya Pavlovich
+   170.168.103.230 | AS63023 Xyber Wave Trade & Marketing - FZCO → AS217987 Xyber Wave Trade & Marketing - FZCO
+   194.33.61.28 | AS60781 RapidSeedbox Ltd → AS200823 MHost LLC
+   104.128.139.92 | AS200740 FIRST SERVER, SOCIEDAD LIMITADA → AS218230 FIRST SERVER, SOCIEDAD LIMITADA
+   109.122.27.132 | AS48031 ipbnb → AS217987 ipbnb
+   138.249.133.207 | AS63023 Costel Savulescu → AS217987 Xyber Wave Trade & Marketing - FZCO
+   185.174.138.87 | AS209242 BaltTrade LLC → AS204997 FIRST SERVER, SOCIEDAD LIMITADA
+   109.69.59.125 | AS200740 FIRST SERVER, SOCIEDAD LIMITADA → AS218230 FIRST SERVER, SOCIEDAD LIMITADA
+   193.239.160.139 | AS200740 FIRST SERVER, SOCIEDAD LIMITADA → AS204339 FIRST SERVER, SOCIEDAD LIMITADA
+   185.106.93.130 | AS204339 FIRST SERVER, SOCIEDAD LIMITADA → AS214602 FIRST SERVER, SOCIEDAD LIMITADA
+   188.130.233.29 | AS30738 KTO OOO → AS204490 Izitell Cloud - FZCO
+   187.52.43.9 | AS63023 ipbnb → AS217987 ipbnb
+   85.137.253.163 | AS6739 ONO_HFC → AS215428 Mykyta Skorobohatko
+   170.168.61.168 | AS63023 Xyber Wave Trade & Marketing - FZCO → AS217987 Xyber Wave Trade & Marketing - FZCO
+
+🔑 ZERTIFIKAT-WECHSEL (111)
+   195.133.84.62 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   198.17.175.126 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   198.17.175.116 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   188.130.238.64 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   193.233.164.97 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   172.81.63.158 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   45.144.52.158 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   195.137.245.113 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   5.34.180.253 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   195.137.244.193 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   195.137.244.119 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   162.216.240.82 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   147.45.50.95 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   45.92.170.8 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   64.188.70.208 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   185.99.97.50 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   45.87.104.242 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   85.192.48.239 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   195.137.244.169 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   109.172.92.171 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   194.58.41.203 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   193.232.179.133 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   178.171.122.159 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   185.207.15.212 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   46.8.220.143 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   193.176.239.139 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   194.190.70.177 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   45.137.190.233 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   85.137.253.167 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   185.99.97.34 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   185.179.189.164 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   141.98.188.210 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   45.86.61.254 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   46.8.220.142 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   194.87.31.45 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   45.155.52.75 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   108.165.164.145 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   5.253.59.120 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   77.91.123.183 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   5.59.233.81 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   194.41.112.73 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   46.8.220.164 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   85.137.253.155 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   185.207.15.53 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   31.148.99.92 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   194.190.70.87 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   217.119.129.120 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   2.27.130.233 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   193.232.179.228 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   87.251.87.192 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   193.23.199.142 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   185.99.97.36 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   103.101.85.50 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   45.140.19.121 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   157.90.39.2 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   109.120.177.58 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   46.8.220.19 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   193.232.179.242 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   193.232.179.49 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   91.227.18.150 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   84.252.74.40 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   80.89.228.35 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   194.33.61.28 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.166.152.249 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.188.181.239 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.221.160.80 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.221.162.76 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   193.23.199.165 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   109.69.62.108 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.128.234.24 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.81.226.180 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   46.8.220.8 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.88.160.9 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   194.76.154.33 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.90.217.83 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.136.126.13 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   94.156.155.15 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.170.153.136 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   2.27.60.58 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.174.138.87 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.88.160.7 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   144.31.53.62 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.12.5.69 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   144.31.49.59 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   46.28.70.183 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.132.255.210 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   103.71.20.135 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   194.190.70.143 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   109.248.247.91 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   95.214.8.33 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.95.203.203 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.176.220.98 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.51.247.240 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   193.23.199.176 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   194.1.239.195 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.132.106.184 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   213.166.68.133 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   80.89.239.36 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   85.137.253.163 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.91.126.198 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.86.62.75 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.112.101.99 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   46.8.220.138 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.129.97.57 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   195.211.98.160 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.94.47.171 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.133.247.70 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.176.220.64 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.9.73.109 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   5.181.158.15 | Old CN: WIN-TVUK0IEHF48 → New CN: WIN-TVUK0IEHF48
+   5.181.158.24 | Old CN: WIN-7A87US7CD4S → New CN: WIN-7A87US7CD4S
+
+📡 TOP ASNs (aktive Hosts)
+   AS212171   UOWH LLC                     141 Hosts  ██████████████████████████████
+   AS209207   Digital Hosting Provider LLC  61 Hosts  ██████████████████████████████
+   AS208626   coopertino.ru                 59 Hosts  ██████████████████████████████
+   AS204601   Podaon SIA                    42 Hosts  ██████████████████████████████
+   AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP  40 Hosts  ██████████████████████████████
+   AS39798    MivoCloud SRL                 35 Hosts  ██████████████████████████████
+   AS63023    CleanVDS.com LLC              32 Hosts  ██████████████████████████████
+   AS398019   Dynu Systems Incorporated     32 Hosts  ██████████████████████████████
+   AS205090   FIRST SERVER, SOCIEDAD LIMITADA  31 Hosts  ██████████████████████████████
+   AS204490   Contel OOO                    29 Hosts  █████████████████████████████
+
+==============================================================

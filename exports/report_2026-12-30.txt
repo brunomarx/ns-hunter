@@ -1,0 +1,113 @@
+==============================================================
+  NetSupport RAT Infrastructure Hunter — 2026-12-30
+==============================================================
+
+📊 GESAMT AKTIVE HOSTS: 1312
+
+🔴 NEU HEUTE (11)
+     31.76.108.172      AS218239   Aurorix Networks, Majuro.    GB  SSL:WIN-J9D866ESIJ2
+     193.233.198.87     AS209207   Digital Hosting Provider LLC US  SSL:DESKTOP-TCRDU4C
+     191.217.215.112    AS215730   H2NEXUS CLOUD SERVICES FZCO  BR  SSL:WIN-J9D866ESIJ2
+     109.120.137.119    AS215730   H2NEXUS LTD                  DE  SSL:WIN-J9D866ESIJ2
+     37.230.117.93      AS29182    JSC IOT                      RU  SSL:WIN-J9D866ESIJ2
+     132.243.202.88     AS216300   New Hosting Technologies LLC US  SSL:WIN-J9D866ESIJ2
+     177.1.193.48       AS197283   PowerRDP Network LTD         BR  SSL:WIN-J9D866ESIJ2
+     109.238.87.72      AS55286    UFO TECHNOLOGIES LIMITED     RU  SSL:WIN-J9D866ESIJ2
+     45.86.62.181       AS212171   UOWH LLC                     GB  SSL:WIN-J9D866ESIJ2
+     92.118.234.155     AS212171   UOWH LLC                     GB  SSL:WIN-J9D866ESIJ2
+     2.26.109.109       AS215590   Xorek.Cloud Frankfurt        GB  SSL:WIN-J9D866ESIJ2
+
+💀 VERSCHWUNDEN (55)
+   46.28.70.183       AS204957   * As an ISP, we provide hosting, virtual, and dedicated servers. (seit 2026-07-22)
+   185.176.220.125    AS39845    2 Cloud Ltd.                 (seit 2026-04-15)
+   79.137.248.0       AS210644   AEZA GROUP LLC               (seit 2026-03-10)
+   5.253.31.112       AS153914   BEAFORT LIMITED              (seit 2026-08-05)
+   46.8.220.179       AS204490   Contel OOO                   (seit 2026-03-10)
+   46.8.221.39        AS204490   Contel OOO                   (seit 2026-03-10)
+   172.81.63.14       AS398019   Dynu Systems Incorporated    (seit 2026-03-10)
+   84.252.75.200      AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-10)
+   45.132.255.210     AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-12)
+   103.71.20.135      AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-20)
+   103.71.20.148      AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-03-20)
+   109.69.59.125      AS218230   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-06-28)
+   185.112.102.214    AS205090   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-06-30)
+   45.150.66.24       AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-10-28)
+   91.219.23.39       AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-12-23)
+   193.202.84.68      AS202226   Great Flower                 (seit 2026-12-23)
+   195.123.240.101    AS204957   Green Floid LLC              (seit 2026-03-10)
+   195.123.244.23     AS204957   Green Floid LLC              (seit 2026-03-10)
+   195.123.212.31     AS50979    Green Floid LLC              (seit 2026-03-29)
+   195.123.240.77     AS204957   Green Floid LLC              (seit 2026-05-26)
+   87.120.93.160      AS215730   H2NEXUS LTD                  (seit 2026-05-16)
+   188.40.208.180     AS24940    HOS-363136                   (seit 2026-03-10)
+   157.90.14.133      AS24940    Hetzner Online GmbH          (seit 2026-03-26)
+   45.12.5.69         AS212872   Internet Hosting LLC         (seit 2026-03-11)
+   46.8.41.129        AS57043    Izitell Cloud - FZCO         (seit 2026-11-23)
+   188.130.238.118    AS215670   LLP Internet Company First Page (seit 2026-05-17)
+   77.73.129.124      AS201814   MEVSPACE sp. z o.o.          (seit 2026-03-26)
+   95.85.236.47       AS200823   MHost LLC                    (seit 2026-03-10)
+   185.86.79.238      AS201094   Mulgin Alexander Sergeevich  (seit 2026-12-23)
+   45.142.30.38       AS215428   Mykyta Skorobohatko          (seit 2026-04-20)
+   193.148.56.185     AS218688   Neterra Ltd.                 (seit 2026-08-20)
+   85.208.185.95      AS204601   NovoServe B.V.               (seit 2026-03-26)
+   144.31.157.221     AS215439   PLAY2GO INTERNATIONAL LIMITED (seit 2026-06-20)
+   185.241.52.189     AS204601   Podaon SIA                   (seit 2026-03-10)
+   45.137.66.170      AS204601   Podaon SIA                   (seit 2026-03-24)
+   45.14.15.79        AS204601   Podaon SIA                   (seit 2026-05-28)
+   84.21.189.52       AS218731   QWINS LTD                    (seit 2026-11-30)
+   13.143.185.77      AS207957   SERV.HOST GROUP LTD          (seit 2026-12-13)
+   13.143.196.109     AS207957   SERV.HOST GROUP LTD          (seit 2026-12-14)
+   48.102.49.244      AS207957   SERV.HOST GROUP LTD          (seit 2026-12-23)
+   2.26.89.121        AS207957   SERV.HOST GROUP LTD          (seit 2026-12-23)
+   193.5.251.135      AS213529   Sculk Ltd.                   (seit 2026-10-23)
+   45.130.151.190     AS212913   Time-Host Ltd                (seit 2026-04-21)
+   193.42.108.42      AS60144    UA-Hosting SIA               (seit 2026-03-10)
+   185.207.15.117     AS212171   UOWH LLC                     (seit 2026-09-08)
+   77.91.102.232      AS212171   UOWH LLC                     (seit 2026-10-03)
+   185.99.97.205      AS212171   UOWH LLC                     (seit 2026-11-12)
+   77.91.123.162      AS212171   UOWH LLC                     (seit 2026-11-30)
+   144.31.53.62       AS201988   VPSPay Networks LTD          (seit 2026-07-28)
+   185.179.188.52     AS44094    Webhost LLC                  (seit 2026-05-08)
+   2.27.69.158        AS215590   Xorek.Cloud Frankfurt        (seit 2026-10-02)
+   193.232.179.119    AS208626   coopertino.ru                (seit 2026-07-27)
+   194.190.70.143     AS208626   coopertino.ru                (seit 2026-10-08)
+   2.27.202.210       AS219337   play2go.cloud - Cheap and reliable hosting (seit 2026-09-01)
+   144.31.76.217      AS213877   u1host ltd                   (seit 2026-11-20)
+
+🔀 ASN-MIGRATIONEN (1)
+   45.92.170.27 | AS60781 RapidSeedbox Ltd → AS212171 UOWH LLC
+
+🔑 ZERTIFIKAT-WECHSEL (19)
+   109.120.137.251 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   45.87.104.57 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   193.233.127.19 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   195.54.33.131 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   185.207.15.231 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   46.8.255.85 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   45.133.203.106 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   185.99.97.14 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   51.38.140.247 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   82.146.46.30 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   80.89.229.120 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.91.126.130 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   85.137.251.16 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   212.86.109.119 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.86.63.153 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   45.66.8.69 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   31.76.31.165 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   85.137.164.75 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   2.26.121.227 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+
+📡 TOP ASNs (aktive Hosts)
+   AS212171   UOWH LLC                     155 Hosts  ██████████████████████████████
+   AS209207   Digital Hosting Provider LLC  67 Hosts  ██████████████████████████████
+   AS208626   coopertino.ru                 52 Hosts  ██████████████████████████████
+   AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP  41 Hosts  ██████████████████████████████
+   AS39798    MivoCloud SRL                 36 Hosts  ██████████████████████████████
+   AS204490   Contel OOO                    35 Hosts  ██████████████████████████████
+   AS63023    CleanVDS.com LLC              33 Hosts  ██████████████████████████████
+   AS398019   Dynu Systems Incorporated     31 Hosts  ██████████████████████████████
+   AS204601   Podaon SIA                    30 Hosts  ██████████████████████████████
+   AS207957   SERV.HOST GROUP LTD           30 Hosts  ██████████████████████████████
+
+==============================================================

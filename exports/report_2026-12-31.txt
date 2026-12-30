@@ -1,0 +1,87 @@
+==============================================================
+  NetSupport RAT Infrastructure Hunter — 2026-12-31
+==============================================================
+
+📊 GESAMT AKTIVE HOSTS: 1315
+
+🔴 NEU HEUTE (10)
+     85.137.166.82      AS62212    EE SmartApe OU               ES  SSL:WIN-J9D866ESIJ2
+     93.94.51.15        AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP IQ  SSL:WIN-J9D866ESIJ2
+     92.63.103.247      AS29182    JSC Datacenter               RU  SSL:WIN-J9D866ESIJ2
+     45.128.234.102     AS215428   Mykyta Skorobohatko          NL  SSL:WIN-J9D866ESIJ2
+     45.12.68.68        AS216300   New Hosting Technologies LLC FI  SSL:WIN-J9D866ESIJ2
+     48.102.40.152      AS219337   PLAY2GO - FZCO               US  SSL:WIN-J9D866ESIJ2
+     194.67.204.211     AS209641   PSERVERS Enterprise Network  RU  SSL:WIN-J9D866ESIJ2
+     177.1.193.47       AS197283   PowerRDP Network LTD         BR  SSL:WIN-J9D866ESIJ2
+     92.118.233.73      AS212171   UOWH LLC                     GB  SSL:WIN-J9D866ESIJ2
+     82.114.229.199     AS48763    smartcenter-as LLC "SMART CENTER" RU  SSL:WIN-J9D866ESIJ2
+
+💀 VERSCHWUNDEN (35)
+   193.238.154.3      AS8254     * As ISP we provide hosting, virtual, and dedicated servers. (seit 2026-07-15)
+   46.28.68.156       AS21100    * As an ISP, we provide hosting, virtual, and dedicated servers. (seit 2026-12-10)
+   109.107.170.154    AS216024   ALEKSEI FEDOROV PR KRUSEVAC  (seit 2026-03-10)
+   45.86.66.202       AS51765    BEAFORT LIMITED              (seit 2026-08-28)
+   46.8.19.229        AS204490   Contel OOO                   (seit 2026-03-10)
+   46.8.221.222       AS204490   Contel OOO                   (seit 2026-07-26)
+   193.233.75.37      AS209207   Digital Hosting Provider LLC (seit 2026-03-13)
+   168.113.215.219    AS209207   Digital Hosting Provider LLC (seit 2026-11-28)
+   185.23.16.10       AS61272    Dominant Plius UAB           (seit 2026-03-31)
+   48.102.7.126       AS200203   F3CLOUD FRANKFURT            (seit 2026-12-23)
+   185.174.138.87     AS204997   FIRST SERVER, SOCIEDAD LIMITADA (seit 2026-04-04)
+   78.153.155.79      AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-03-10)
+   147.45.221.54      AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP (seit 2026-08-03)
+   5.34.182.67        AS21100    GREEN FLOID LLC              (seit 2026-03-10)
+   94.183.203.103     AS212743   Gold IP L.L.C-FZ administers the IP address resource only. (seit 2026-12-15)
+   195.123.208.61     AS50979    Green Floid LLC              (seit 2026-07-25)
+   179.254.164.111    AS212701   Hostinux Limited             (seit 2026-12-05)
+   109.248.239.129    AS204490   Izitell Cloud - FZCO         (seit 2026-12-10)
+   83.220.170.248     AS29182    JSC Datacenter               (seit 2026-12-23)
+   185.186.140.200    AS204490   Kontel LLC                   (seit 2026-12-11)
+   185.186.140.237    AS204490   Kontel LLC                   (seit 2026-12-23)
+   108.165.164.252    AS210457   Kyonix Networks Limited      (seit 2026-03-13)
+   2.27.60.58         AS210457   Kyonix Networks Limited      (seit 2026-12-01)
+   188.130.238.82     AS215670   LLP Internet Company First Page (seit 2026-05-31)
+   77.105.130.82      AS216300   New Hosting Technologies LLC (seit 2026-12-23)
+   185.5.250.243      AS209641   PSERVERS Enterprise Network  (seit 2026-03-12)
+   45.133.247.216     AS209641   PSERVERS Enterprise Network  (seit 2026-03-27)
+   45.91.203.252      AS204601   Peetinvest B.V.              (seit 2026-03-20)
+   94.156.155.15      AS207957   SERV.HOST GROUP LTD          (seit 2026-03-20)
+   185.170.153.136    AS207957   SERV.HOST GROUP LTD          (seit 2026-07-24)
+   185.102.115.117    AS218688   WULDI LLC                    (seit 2026-03-13)
+   2.26.20.135        AS215590   Xorek.Cloud Amsterdam        (seit 2026-12-23)
+   138.249.133.207    AS217987   Xyber Wave Trade & Marketing - FZCO (seit 2026-11-24)
+   187.52.43.5        AS217987   ipbnb                        (seit 2026-10-31)
+   2.26.84.205        AS215439   play2go.cloud - Cheap and reliable hosting (seit 2026-06-29)
+
+🔀 ASN-MIGRATIONEN (1)
+   95.81.122.203 | AS39308 Hamara System Tabriz Engineering Company → AS205090 FIRST SERVER, SOCIEDAD LIMITADA
+
+🔑 ZERTIFIKAT-WECHSEL (14)
+   198.17.175.242 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   94.141.161.13 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   45.92.170.19 | Old CN: DESKTOP-2NFCDE2 → New CN: DESKTOP-2NFCDE2
+   45.90.46.182 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   185.179.191.39 | Old CN: DESKTOP-TCRDU4C → New CN: DESKTOP-TCRDU4C
+   77.220.214.27 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   195.211.99.60 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.105.91.238 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   46.8.221.90 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.51.121.209 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   108.165.164.77 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   185.217.199.144 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   193.23.199.54 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+   176.57.70.50 | Old CN: WIN-J9D866ESIJ2 → New CN: WIN-J9D866ESIJ2
+
+📡 TOP ASNs (aktive Hosts)
+   AS212171   UOWH LLC                     157 Hosts  ██████████████████████████████
+   AS209207   Digital Hosting Provider LLC  66 Hosts  ██████████████████████████████
+   AS208626   coopertino.ru                 53 Hosts  ██████████████████████████████
+   AS215540   GLOBAL CONNECTIVITY SOLUTIONS LLP  40 Hosts  ██████████████████████████████
+   AS39798    MivoCloud SRL                 36 Hosts  ██████████████████████████████
+   AS204490   Contel OOO                    36 Hosts  ██████████████████████████████
+   AS63023    CleanVDS.com LLC              34 Hosts  ██████████████████████████████
+   AS204601   Podaon SIA                    31 Hosts  ██████████████████████████████
+   AS205090   FIRST SERVER, SOCIEDAD LIMITADA  31 Hosts  ██████████████████████████████
+   AS398019   Dynu Systems Incorporated     31 Hosts  ██████████████████████████████
+
+==============================================================
